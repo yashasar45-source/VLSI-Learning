@@ -1,48 +1,48 @@
-\● VLSI Learning Repository
+◯ VLSI Learning Repository
 
 
 
-\● About Me
+◯ About Me
 
 I am an Electronics and Communication Engineering student interested in VLSI and Semiconductor Technology.
 
 
 
-\● Learning Objectives
+◯ Learning Objectives
 
-\- Introduction to VLSI Design
+• Introduction to VLSI Design
 
-\- Digital Electronics
+• Digital Electronics
 
-\- Verilog HDL
+• Verilog HDL
 
-\- CMOS Technology
+• CMOS Technology
 
-\- Semiconductor Devices
+• Semiconductor Devices
 
-\- Digital IC Design
-
-
-
-\● Tools and Technologies
-
-\- Git and GitHub
-
-\- Verilog HDL
-
-\- Linux
-
-\- EDA Tools
+• Digital IC Design
 
 
 
-\● Learning Journey
+◯ Tools and Technologies
+
+• Git and GitHub
+
+• Verilog HDL
+
+• Linux
+
+• EDA Tools
+
+
+
+◯ Learning Journey
 
 This repository documents my VLSI learning journey, practical exercises, notes, and projects.
 
 
 
-\● Author
+◯ Author
 
 Yahas A R
 
