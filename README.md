@@ -1,14 +1,14 @@
-\# VLSI Learning Repository
+\● VLSI Learning Repository
 
 
 
-\## About Me
+\● About Me
 
 I am an Electronics and Communication Engineering student interested in VLSI and Semiconductor Technology.
 
 
 
-\## Learning Objectives
+\● Learning Objectives
 
 \- Introduction to VLSI Design
 
@@ -24,7 +24,7 @@ I am an Electronics and Communication Engineering student interested in VLSI and
 
 
 
-\## Tools and Technologies
+\● Tools and Technologies
 
 \- Git and GitHub
 
@@ -36,13 +36,13 @@ I am an Electronics and Communication Engineering student interested in VLSI and
 
 
 
-\## Learning Journey
+\● Learning Journey
 
 This repository documents my VLSI learning journey, practical exercises, notes, and projects.
 
 
 
-\## Author
+\● Author
 
 Yahas A R
 
