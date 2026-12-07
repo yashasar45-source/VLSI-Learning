@@ -44,5 +44,5 @@ This repository documents my VLSI learning journey, practical exercises, notes, 
 
 \## Author
 
-Your Name
+Yahas A R
 
