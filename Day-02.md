@@ -1,21 +1,42 @@
-# VLSI Learning - Day 02
+# VLSI Learning – Day 02
 
-## Topic: Git and GitHub
+# 
 
-### What I Learned
+# Topic: Git and GitHub – Version Control
 
-1. Git is a distributed version control system.
-2. GitHub is a platform for hosting repositories.
-3. Version control tracks changes in files.
-4. A repository stores project files and history.
-5. A commit saves a snapshot of changes.
-6. Branching allows independent development.
-7. Merging combines changes from branches.
-8. Cloning creates a local copy of a repository.
-9. Git Push uploads commits to GitHub.
-10. Git Pull downloads and integrates changes.
+# 
 
-## Practical Learning
+# What I Learned
 
-Today I learned Git commands and version control
-using WSL Ubuntu terminal.
+# 
+
+# 1\. Git is a version control system.
+
+# 2\. GitHub is an online platform for hosting repositories.
+
+# 3\. Version control tracks changes in files.
+
+# 4\. A repository stores project files and their history.
+
+# 5\. A commit saves a snapshot of changes.
+
+# 6\. Branching creates a separate development path.
+
+# 7\. Merging combines changes from branches.
+
+# 8\. Cloning creates a local copy of a repository.
+
+# 9\. Git Push uploads commits to GitHub.
+
+# 10\. Git Pull downloads and integrates remote changes.
+
+# 
+
+# 
+
+# Conclusion
+
+# 
+
+# Today I learned how Git and GitHub help developers track changes, manage projects and collaborate efficiently.
+
