@@ -1,48 +1,74 @@
-◯ VLSI Learning Repository
+
+
+\# VLSI Learning Repository
 
 
 
-◯ About Me
+\## About This Repository
 
-   I am an Electronics and Communication Engineering student interested in VLSI and Semiconductor Technology.
-
-
-
-◯ Learning Objectives
-
-   • Introduction to VLSI Design
-
-   • Digital Electronics
-
-   • Verilog HDL
-
-   • CMOS Technology
-
-   • Semiconductor Devices
-
-   • Digital IC Design
+This repository documents my learning journey in VLSI (Very Large Scale Integration).
 
 
 
-◯ Tools and Technologies
+\## Task 01: GitHub Setup \& Repository Creation
 
-   • Git and GitHub
+\- Created a GitHub account and repository.
 
-   • Verilog HDL
+\- Configured Git.
 
-   • Linux
+\- Practiced basic Git commands.
 
-   • EDA Tools
-
-
-
-◯ Learning Journey
-
-   This repository documents my VLSI learning journey, practical exercises, notes, and projects.
+\- Uploaded learning materials to GitHub.
 
 
 
-◯ Author
+\## Task 02: Git \& GitHub – Version Control Challenge
 
-   Yahas A R
+\- Practiced git add, commit and push.
+
+\- Learned repository management.
+
+\- Created and updated project files.
+
+\- Practiced version control.
+
+\- Maintained commit history.
+
+
+
+\## Task 03: GitHub Collaboration \& Advanced Version Control
+
+\- Created a professional folder structure.
+
+\- Practiced feature branches.
+
+\- Created Pull Requests.
+
+\- Practiced merging branches.
+
+\- Practiced merge conflict resolution.
+
+\- Created GitHub Issues and Project board.
+
+
+
+\## Technologies Used
+
+\- Git
+
+\- GitHub
+
+\- VS Code
+
+\- Verilog HDL
+
+\- Markdown
+
+
+
+\## Author
+
+Yashas A R
+
+
 
