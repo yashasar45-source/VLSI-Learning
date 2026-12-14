@@ -38,9 +38,7 @@ I am an Electronics and Communication Engineering student interested in VLSI and
 
 ◯ Learning Journey
 
-This repository documents my VLSI learning journey, practical exercises, notes, and projects.
-
-
+This repository documents my VLSI learning journey - FEATURE BRANCH VERSION.
 
 
 
