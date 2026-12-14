@@ -1,12 +1,10 @@
-
-
 \# VLSI Learning Repository
 
 
 
 \## About This Repository
 
-This repository documents my learning journey in VLSI (Very Large Scale Integration).
+This repository documents my VLSI learning journey - FEATURE VERSION.
 
 
 
@@ -69,6 +67,4 @@ This repository documents my learning journey in VLSI (Very Large Scale Integrat
 \## Author
 
 Yashas A R
-
-
 
